@@ -33,3 +33,19 @@ uploads/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Virtual environments
+venv/
+venv_backup/
+.venv/
+
+# Environment variables
+.env
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
